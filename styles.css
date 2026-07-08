@@ -1,0 +1,124 @@
+html,
+body {
+    display: flex;
+    margin: auto;
+    padding: auto;
+    height: 100%;
+    width: 100%;
+}
+
+div {
+    display: flex;
+}
+
+#rightSection, #leftSection{
+    flex-direction: column;
+
+}
+
+#rightSection {
+    justify-content: space-around;
+    background-color: rgb(237, 245, 244);
+    flex:  1;
+}
+
+#rightSection div {
+    padding: 10px; 
+}
+
+#boxOne {
+    font-size: 30px;
+    margin-left: 3%;
+    font-weight: 500;
+}
+
+#boxTwo {
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 1px 15px 1px rgba(0, 0, 0, 0.8);
+}
+
+#boxThree {
+    display: flex;
+    flex-direction: column;
+}
+
+button {  
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgba(76, 163, 76, 0.945);
+    font-weight: 600;
+    color: aliceblue;
+    font-size: 100%;
+}
+
+#btn {
+    margin: 10px;
+}
+
+#leftSection {
+    justify-content: center;
+    background-image: url(assets/jungle.avif);
+    background-size: cover;
+    color: rgb(255, 255, 255);
+    font-family: myFont;
+    font-size: 500%;
+    width: 30%;
+}
+
+#text {
+    align-items: center;
+}
+
+#head {
+    height: 100px;
+}
+
+#logo {
+    display: flex;
+    height: fit-content;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.349);
+}
+
+@font-face {
+    font-family: myFont;
+    src: url(norse/Norsebold.otf);
+}
+
+#logo div {
+    padding: 5px;
+    margin: 5px;
+}
+#boxTwo {
+    display: flex;
+    flex-direction: column;
+}
+
+#formColumnsBox {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+} 
+
+#formColumnOne,
+#formColumnTwo {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    height: 25px;
+}
+
+
+#login {
+    color: rgb(85, 121, 31);
+    font-weight: 900;
+}
+
+input:user-invalid {
+    border-color: red;
+}
+input:user-valid {
+    border-color: green;
+}
